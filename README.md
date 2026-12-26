@@ -56,6 +56,9 @@ Visual pages: [AI engineering playbook](https://claude.ai/artifact/YWuhi6up6cqA4
 
 My own project rules, plus ideas from:
 
+- The AI SDLC guide by Bargav: the six phases, the order of the skills and the shared API contract
 - [Matt Pocock's skills](https://github.com/mattpocock/skills)
-- Baishampayan Ghose's talk on reliable AI software ([slides](https://deck.spraka.sh/bg-reliable-software), [video](https://www.youtube.com/watch?v=OWiDysTb4T8))
-- [Harness Engineering Is Cybernetics](https://x.com/odysseus0z/status/2030416758138634583)
+- [Impeccable](https://github.com/pbakaus/impeccable), by Paul Bakaus: the product and design steps
+- Baishampayan "BG" Ghose's talk "Trust me, bro", 12 December 2026 ([video](https://www.youtube.com/watch?v=OWiDysTb4T8), [slides](https://deck.spraka.sh/bg-reliable-software))
+- [Guide to that talk](https://bsbarkur.github.io/explainers/bg-ghose-reliable-software/), with slides and a transcript, on bsbarkur's GitHub site
+- [Harness Engineering Is Cybernetics](https://x.com/odysseus0z/status/2030416758138634583), by George (@odysseus0z)
