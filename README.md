@@ -17,19 +17,23 @@ How I build software with AI agents. This repository is the source of truth: if 
 
 Feedback from phase 6 goes back to phase 3.
 
-## The loop for one change
+## The cybernetic loop
+
+From BG Ghose's talk. Steer the system by feeding its result back in, like a thermostat.
 
 ```mermaid
 flowchart LR
-    S[Spec] --> A[Agent writes]
-    A --> C[Checks judge]
-    C --> Q{Good enough?}
-    Q -->|Yes| D[I read the diff and approve]
-    Q -->|No| A
-    Q -.->|Stuck| S
+    G["Goal: my spec"] --> C{"Compare: pass, or a gap?"}
+    C -->|Gap| K["Controller: me or my harness"]
+    K --> A["Actuator: AI agent"]
+    A --> S["System: my codebase"]
+    S --> T["Sensor: tests and linters"]
+    T -->|Feedback| C
+    D["Disturbance: new idea or bug"] -.-> S
+    C -->|Pass| R["I read the diff, then ship"]
 ```
 
-If it keeps going round without improving, I step in and change the spec or the checks.
+If it keeps going round without improving, I step in and change the goal or the checks.
 
 ## Files
 
