@@ -22,7 +22,7 @@ Feedback from phase 6 goes back to phase 3.
 From BG Ghose's talk. Steer the system by feeding its result back in, like a thermostat.
 
 ```mermaid
-flowchart LR
+flowchart TD
     G["Goal: my spec"] --> C{"Compare: pass, or a gap?"}
     C -->|Gap| K["Controller: me or my harness"]
     K --> A["Actuator: AI agent"]
