@@ -1,0 +1,61 @@
+# My AI engineering system
+
+How I build software with AI agents. This repository is the source of truth: if something changes, I change it here first.
+
+**One idea:** I own the process. The AI writes, and I decide and check.
+
+## The six phases
+
+| Phase | I do | The AI does | Result |
+| --- | --- | --- | --- |
+| 1. Set up | Install tools, sign in, keep keys out of git | Set the issue tracker, labels and doc locations | `AGENTS.md`, `docs/agents/` |
+| 2. Define | Say who it is for, why, and the limits | Interview me | `PRODUCT.md` |
+| 3. Sharpen | Answer each question | Find conflicts, record decisions | `CONTEXT.md`, ADRs, a prototype of the risky part |
+| 4. Plan | Approve the spec and the tickets | Write the API contract, spec and thin tickets | `docs/api-contract.md`, GitHub issues |
+| 5. Build | Read the tests and the diff | One ticket at a time, test first, then review | Code, tests, proof |
+| 6. Deploy | Say yes, then check real values | Build, deploy, check health after each step | A live app and new feedback |
+
+Feedback from phase 6 goes back to phase 3.
+
+## The loop for one change
+
+```mermaid
+flowchart LR
+    S[Spec] --> A[Agent writes]
+    A --> C[Checks judge]
+    C --> Q{Good enough?}
+    Q -->|Yes| D[I read the diff and approve]
+    Q -->|No| A
+    Q -.->|Stuck| S
+```
+
+If it keeps going round without improving, I step in and change the spec or the checks.
+
+## Files
+
+| File | Use it for |
+| --- | --- |
+| [AGENTS.md](AGENTS.md) | Rules every AI agent reads. Copy it into each new app |
+| [CHECKLIST.md](CHECKLIST.md) | Starting a new app |
+| [CHECKS.md](CHECKS.md) | The four gates and the six kinds of checks |
+| [PROMPTS.md](PROMPTS.md) | Skills and prompts I reuse |
+| [DECISIONS.md](DECISIONS.md) | What I changed in this system, and why |
+
+Visual pages: [AI engineering playbook](https://claude.ai/artifact/YWuhi6up6cqA4J2tUczoVj) and [Reliable AI software](https://claude.ai/artifact/BAYZ7Rutq872iBjfrSDoEp).
+
+## Rules I keep
+
+- The repository holds the context, not the chat.
+- AI understands, code calculates. Numbers come from tested code.
+- If data is missing, show the reason. Never guess.
+- Choose boring tools I already understand.
+- A blocked or skipped check is not a pass.
+- Nothing is committed, pushed or deployed until I say so.
+
+## Where this came from
+
+My own project rules, plus ideas from:
+
+- [Matt Pocock's skills](https://github.com/mattpocock/skills)
+- Baishampayan Ghose's talk on reliable AI software ([slides](https://deck.spraka.sh/bg-reliable-software), [video](https://www.youtube.com/watch?v=OWiDysTb4T8))
+- [Harness Engineering Is Cybernetics](https://x.com/odysseus0z/status/2030416758138634583)
