@@ -56,7 +56,7 @@ Visual pages: [AI engineering playbook](https://claude.ai/artifact/YWuhi6up6cqA4
 
 My own project rules, plus ideas from:
 
-- The AI SDLC guide by Bargav: the six phases, the order of the skills and the shared API contract
+- [The AI SDLC guide](https://claude.ai/artifact/2nW6XXHkj6vw6NaN8sQvwp) by Bargav: the six phases, the order of the skills and the shared API contract
 - [Matt Pocock's skills](https://github.com/mattpocock/skills)
 - [Impeccable](https://github.com/pbakaus/impeccable), by Paul Bakaus: the product and design steps
 - Baishampayan "BG" Ghose's talk "Trust me, bro", 12 December 2026 ([video](https://www.youtube.com/watch?v=OWiDysTb4T8), [slides](https://deck.spraka.sh/bg-reliable-software))
