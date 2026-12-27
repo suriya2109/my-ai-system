@@ -47,6 +47,8 @@ If it keeps going round without improving, I step in and change the goal or the 
 
 Visual pages: [AI engineering playbook](https://claude.ai/artifact/YWuhi6up6cqA4J2tUczoVj) and [Reliable AI software](https://claude.ai/artifact/BAYZ7Rutq872iBjfrSDoEp).
 
+Reading list: [AI engineering links and event notes](https://docs.google.com/spreadsheets/d/1fdXtFw5BYFool7e92Zhn_BWOkZ6tFDEa6SP9-4Ym_0s/edit?gid=0#gid=0) (Google Sheet). Articles, videos and tools to study, plus my notes from the AI Native Development event.
+
 ## Rules I keep
 
 - The repository holds the context, not the chat.
